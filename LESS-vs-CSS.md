@@ -1,5 +1,4 @@
-Используем LESS поверх CSS. 
-
+### Используем LESS поверх CSS. 
 Получаем: переменные, наследование, вложенности, разные плюшки.
 
 Подробнее тут: http://lesscss.org/
@@ -9,3 +8,6 @@
 
 Guide:
 [http://lesscss.org/features/](http://lesscss.org/features/)
+
+### Цветовая схема:
+http://colorscheme.ru/#3A31H----A1uR
