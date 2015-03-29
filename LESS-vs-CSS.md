@@ -3,4 +3,7 @@
 Подробнее тут: http://lesscss.org/
 
 Подключаем через настройку плагина WebStorm:
-http://predvoditelev.ru/less_to_css_in_phpstorm_win/
+[http://predvoditelev.ru/less_to_css_in_phpstorm_win/](http://predvoditelev.ru/less_to_css_in_phpstorm_win/)
+
+Guide:
+[http://lesscss.org/features/](http://lesscss.org/features/)
