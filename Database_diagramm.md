@@ -1,3 +1,8 @@
-![Database version 1](http://img162.imagevenue.com/img.php?image=64917_prueba1_bmp_122_355lo.jpg)
+# Схема базы данных
 
-[direct link ](http://img162.imagevenue.com/img.php?image=64917_prueba1_bmp_122_355lo.jpg)
+Скрипт и диаграмма лежит в папке database
+
+* Журналирование событий предполагает формирование строк для каждого события.
+* Коэффиценты участия не выставляются, если они не изменялись.
+
+![](https://fwallet.tk/doc/database.png)
