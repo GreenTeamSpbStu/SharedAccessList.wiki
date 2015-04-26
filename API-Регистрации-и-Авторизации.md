@@ -47,3 +47,4 @@ http://localhost:1500/auth.api?mail=suhininalex@gmail.com
 
 ###Кросс-доменные запросы (надо проверить)
 http://javascript.ru/ajax/cross-origin-2#xmlhttprequest-2-xdomainrequest
+http://enable-cors.org/server_apache.html
