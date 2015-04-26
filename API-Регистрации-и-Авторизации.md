@@ -1,0 +1,46 @@
+### Регистрация
+
+Запрос для регистрации осуществляется на адрес reg.api
+
+Обязательные параметры для передачи:
+* mail
+* name
+* passwd
+
+В случае успеха ничего возвращается код 200 и пустой вывод, в противном случае код 500 и информация об ошибке.
+
+Примеры запросов и ответов:
+
+* http://localhost:1500/reg.api?mail=suhininalex@gmail.com&name=suhininalex&passwd=11235813
+
+<пусто>
+
+{"message":"There is user with same email!","exception":"IllegalArgumentException"}
+
+* http://localhost:1500/reg.api?mail=suhininalex@gmail.com&name=suhininalex
+
+{"message":"Missing some input parameters!","exception":"IllegalArgumentException"}
+
+### Авторизация
+
+Запрос для авторизации осуществляется на адрес auth.api. В случае успеха возвращается уникальный токен для пользователя. Дальнейшие действия осуществляются при помощи токена.
+
+Обязательные параметры для передачи:
+* mail
+* passwd
+
+Примеры запросов и ответов:
+
+* http://localhost:1500/auth.api?mail=suhininalex@gmail.com&passwd=11235813
+
+{"token":"a7daaf9d3878325300fbd919750ff09a"}
+
+{"token":"8afebf0f260728d526a787050fabe069"}
+
+* http://localhost:1500/auth.api?mail=suhininalex@gmail.com&passwd=11235813
+
+{"message":"Wrong password or login!","exception":"IllegalAccessException"}
+
+* http://localhost:1500/auth.api?mail=suhininalex@gmail.com
+
+{"message":"Missing some input parameters!","exception":"IllegalArgumentException"}
