@@ -44,3 +44,6 @@ http://localhost:1500/auth.api?mail=suhininalex@gmail.com&passwd=11235813
 http://localhost:1500/auth.api?mail=suhininalex@gmail.com
 
 * {"message":"Missing some input parameters!","exception":"IllegalArgumentException"}
+
+###Кросс-доменные запросы (надо проверить)
+http://javascript.ru/ajax/cross-origin-2#xmlhttprequest-2-xdomainrequest
