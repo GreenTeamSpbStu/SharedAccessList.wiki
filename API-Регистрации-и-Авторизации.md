@@ -1,3 +1,7 @@
+### Web service
+Запуск в фоновом режиме: java -jar /home/project/java/FWalletServer.jar 1>/dev/null 2>/dev/null &
+Рабочий порт https: 25565
+
 ### Регистрация
 
 Запрос для регистрации осуществляется на адрес reg.api
