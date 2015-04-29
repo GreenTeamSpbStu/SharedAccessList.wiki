@@ -50,6 +50,13 @@ http://localhost:1500/auth.api?mail=suhininalex@gmail.com
 
 * {"message":"Missing some input parameters!","exception":"IllegalArgumentException"}
 
+### Создание группы
+Запрос для создания группы осуществляется на адрес createGroup.api
+
+Обязательные параметры для передачи:
+* name
+* ownerId
+
 ###Кросс-доменные запросы (надо проверить)
 http://javascript.ru/ajax/cross-origin-2#xmlhttprequest-2-xdomainrequest
 http://enable-cors.org/server_apache.html
