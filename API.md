@@ -75,7 +75,9 @@ https://fwallet.tk:25565/user.api?token=bedef62688f99659feebda4bfde09bfe&profile
 
 https://fwallet.tk:25565/user.api?token=bedef62688f99659feebda4bfde09bfe&profile&groups&notifications
 
-{"profile":{"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}} //// groups и notifications пока не реализовано
+{"profile":{"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}} 
+
+!!!groups и notifications пока не реализовано
 
 ###Кросс-доменные запросы (надо проверить)
 http://javascript.ru/ajax/cross-origin-2#xmlhttprequest-2-xdomainrequest
