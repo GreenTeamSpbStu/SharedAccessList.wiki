@@ -56,6 +56,11 @@ http://fwallet.tk:25565/auth.api?mail=suhininalex@gmail.com
 Обязательные параметры для передачи:
 * name
 * ownerId
+Обязательные параметры для передачи:
+* description
+
+Примеры запросов:
+https://fwallet.tk:25565/createGroup?token=bedef62688f99659feebda4bfde09bfe&name=group1&ownerId=2
 
 ### Запрос данных о пользователе
 Для получения данных о пользователе необходимо отправит запрос на адрес user.api
