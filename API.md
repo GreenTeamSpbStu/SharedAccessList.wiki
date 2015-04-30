@@ -42,7 +42,7 @@ http://fwallet.tk:25565/auth.api?mail=suhininalex@gmail.com&passwd=11235813
 
 * {"token":"8afebf0f260728d526a787050fabe069"}
 
-http://localhost:1500/auth.api?mail=suhininalex@gmail.com&passwd=11235813
+http://fwallet.tk:25565/auth.api?mail=suhininalex@gmail.com&passwd=11235813
 
 * {"message":"Wrong password or login!","exception":"IllegalAccessException"}
 
