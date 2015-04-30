@@ -67,13 +67,13 @@ http://fwallet.tk:25565/auth.api?mail=suhininalex@gmail.com
 * groups
 * notifications
 
-Пример запроса - ответа
+Примеры запроса - ответа
 
-https://fwallet.tk:25565/user.api?token=bedef62688f99659feebda4bfde09bfe&profile
+1. https://fwallet.tk:25565/user.api?token=bedef62688f99659feebda4bfde09bfe&profile
 
 {"profile":{"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}}
 
-https://fwallet.tk:25565/user.api?token=bedef62688f99659feebda4bfde09bfe&profile&groups&notifications
+2. https://fwallet.tk:25565/user.api?token=bedef62688f99659feebda4bfde09bfe&profile&groups&notifications
 
 {"profile":{"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}} 
 
