@@ -83,5 +83,7 @@ https://fwallet.tk:25565/user.api?token=bedef62688f99659feebda4bfde09bfe&profile
 http://enable-cors.org/server_apache.html
 
 Если страница делает CORS запрос, то необходимо НЕ использовать порт в адресе:
+
 https://fwallet.tk:25565 - НЕ сработает
+
 https://api.fwallet.tk - сработает
