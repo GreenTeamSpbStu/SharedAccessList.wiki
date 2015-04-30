@@ -57,6 +57,16 @@ http://fwallet.tk:25565/auth.api?mail=suhininalex@gmail.com
 * name
 * ownerId
 
+### Запрос данных о пользователе
+Для получения данных о пользователе необходимо отправит запрос на адрес user.api
+Обязательные параметры для передачи:
+* token
+Необязательные параметры:
+* profile
+* groups
+* notifications
+
+
 ###Кросс-доменные запросы (надо проверить)
 http://javascript.ru/ajax/cross-origin-2#xmlhttprequest-2-xdomainrequest
 http://enable-cors.org/server_apache.html
