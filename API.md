@@ -65,28 +65,34 @@ https://fwallet.tk:25565/createGroup?token=bedef62688f99659feebda4bfde09bfe&name
 ### Запрос данных о пользователе
 Для получения данных о пользователе необходимо отправит запрос на адрес user.api
 Обязательные параметры для передачи:
-* token
+* token или id
 
 Необязательные параметры:
 * profile
 * groups
-* notifications
+* invitations
 
 Примеры запроса - ответа
 
-https://fwallet.tk:25565/user.api?token=bedef62688f99659feebda4bfde09bfe&profile
+https://fwallet.tk:25565/user.get?token=bedef62688f99659feebda4bfde09bfe&profile
 
-{"profile":{"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}}
+* {"profile":{"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}}
 
-https://fwallet.tk:25565/user.api?token=bedef62688f99659feebda4bfde09bfe&profile&groups&notifications
+https://fwallet.tk:25565/user.get?token=bedef62688f99659feebda4bfde09bfe&profile&groups&notifications
 
-{"profile":{"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}} 
+* {"profile":{"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}} 
 
 Для получения приглашений указать параметр invitations:
 
 http://fwallet:25565/user.get?token=7fb2acb95b170de82ba4b2308615bbad&invitations&profile
 
 * {"invitaitons":[{"groupId":1,"invitationTime":2015-05-02 00:32:24.0,"senderId":62}],"profile":{"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}}
+
+Если указан параметр id, то возвращается только профиль пользователя.
+
+http://fwallet:25565/user.get?token=9be0f8abd9a3058295bc5ca5fd61a7de&profile&invitations&id=17
+
+{"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}
 
 ### Получение информации о группе
 
