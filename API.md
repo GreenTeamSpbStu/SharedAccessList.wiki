@@ -82,13 +82,20 @@ https://fwallet.tk:25565/user.api?token=bedef62688f99659feebda4bfde09bfe&profile
 
 {"profile":{"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}} 
 
-!!!groups и notifications пока не реализовано
+Для получения приглашений указать параметр invitations:
 
-###Кросс-доменные запросы
-http://enable-cors.org/server_apache.html
+http://fwallet:25565/user.get?token=7fb2acb95b170de82ba4b2308615bbad&invitations&profile
 
-Если страница делает CORS запрос, то необходимо НЕ использовать порт в адресе:
+* {"invitaitons":[{"groupId":1,"invitationTime":2015-05-02 00:32:24.0,"senderId":62}],"profile":{"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}}
 
-https://fwallet.tk:25565 - НЕ сработает
+### Получение информации о группе
 
-https://api.fwallet.tk - сработает
+Обязательное поле - id
+
+Пример запроса:
+
+http://fwallet:25565/group.get?id=1
+
+* {"id":1,"creationDate":2015-05-01 22:35:38.0,"ownerId":17,"description":"Группа быстрого реагирования для ослепления вражеской команды.","name":"Быдлокодеры"}
+
+!!!groups пока не реализовано
