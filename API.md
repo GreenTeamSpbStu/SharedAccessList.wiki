@@ -50,18 +50,6 @@ http://fwallet.tk:25565/auth?mail=suhininalex@gmail.com
 
 * {"message":"Missing some input parameters!","exception":"IllegalArgumentException"}
 
-### Создание группы
-Запрос для создания группы осуществляется на адрес createGroup.api
-
-Обязательные параметры для передачи:
-* name
-* ownerId
-Обязательные параметры для передачи:
-* description
-
-Примеры запросов:
-https://fwallet.tk:25565/createGroup?token=bedef62688f99659feebda4bfde09bfe&name=group1&ownerId=2
-
 ### Запрос данных о пользователе
 Для получения данных о пользователе необходимо отправит запрос на адрес user.api
 Обязательные параметры для передачи:
@@ -72,7 +60,7 @@ https://fwallet.tk:25565/createGroup?token=bedef62688f99659feebda4bfde09bfe&name
 * groups
 * invitations
 
-Примеры запроса - ответа
+Примеры запросов:
 
 https://fwallet.tk:25565/user.get?token=bedef62688f99659feebda4bfde09bfe&profile
 
@@ -82,13 +70,13 @@ https://fwallet.tk:25565/user.get?token=bedef62688f99659feebda4bfde09bfe&profile
 
 * {"profile":{"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}} 
 
-Для получения приглашений указать параметр invitations:
+**Для получения приглашений указать параметр invitations:**
 
 http://fwallet:25565/user.get?token=7fb2acb95b170de82ba4b2308615bbad&invitations&profile
 
 * {"invitaitons":[{"groupId":1,"invitationTime":2015-05-02 00:32:24.0,"senderId":62}],"profile":{"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}}
 
-Если указан параметр id, то возвращается только профиль пользователя.
+**Если указан параметр id, то возвращается только профиль пользователя:**
 
 http://fwallet:25565/user.get?token=9be0f8abd9a3058295bc5ca5fd61a7de&profile&invitations&id=17
 
@@ -105,3 +93,16 @@ http://fwallet:25565/group.get?id=1
 * {"id":1,"creationDate":2015-05-01 22:35:38.0,"ownerId":17,"description":"Группа быстрого реагирования для ослепления вражеской команды.","name":"Быдлокодеры"}
 
 !!!groups пока не реализовано
+
+### Создание группы
+Запрос для создания группы осуществляется на адрес createGroup.api
+
+Обязательные параметры для передачи:
+* name
+* ownerId
+Обязательные параметры для передачи:
+* description
+
+Примеры запросов:
+
+https://fwallet.tk:25565/createGroup?token=bedef62688f99659feebda4bfde09bfe&name=group1&ownerId=2
