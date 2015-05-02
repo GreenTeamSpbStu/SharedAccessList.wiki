@@ -1,3 +1,5 @@
+## ВНИМАНИЕ ФОРМАТ ОТВЕТОВ МОЖЕТ БЫТЬ УСТАРЕВШИМ. ПРОВЕРЯЙТЕ ИСПОЛЬЗУЯ БРАУЗЕР!
+
 ### Web service
 Запуск в фоновом режиме: `java -jar /home/project/java/FWalletServer.jar 1>/dev/null 2>/dev/null &`
 
