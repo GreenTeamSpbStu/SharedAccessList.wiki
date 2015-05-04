@@ -143,6 +143,31 @@ http://localhost:25565/invitation.create?token=d2f36ab55b13d92868a815c43e679728&
 * Отсутствие в группе для приглашения
 * Пользователь уже приглашен
 
+### Передача денег
+
+Запрос для перечисления средств осуществляется на адрес participant.give
+
+Обязательные параметры:
+
+* groupId
+* token
+* recipientId (получатель)
+* amount (>0)
+
+Пример запроса:
+
+http://localhost:25565/participant.give?token=152f3f0dc44315df6430ebc82889fb3b&groupId=1&recipientId=62&amount=-20
+
+* {"message":"Amount must be positive!","exception":"IllegalArgumentException"}
+
+http://localhost:25565/participant.give?token=152f3f0dc44315df6430ebc82889fb3b&groupId=1&recipientId=62&amount=20
+
+* <Пусто>
+
+http://localhost:25565/participant.give?token=152f3f0dc44315df6430ebc82889fb3b&groupId=1&recipientId=61&amount=20
+
+*{"message":"Sender and recipient must be in same group!","exception":"IllegalAccessException"}
+
 ### Создание группы
 Запрос для создания группы осуществляется на адрес createGroup.api
 
