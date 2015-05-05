@@ -169,7 +169,7 @@ http://localhost:25565/participant.give?token=152f3f0dc44315df6430ebc82889fb3b&g
 *{"message":"Sender and recipient must be in same group!","exception":"IllegalAccessException"}
 
 ### Создание группы
-Запрос для создания группы осуществляется на адрес createGroup.api
+Запрос для создания группы осуществляется на адрес /group.create
 
 Обязательные параметры для передачи:
 * name
