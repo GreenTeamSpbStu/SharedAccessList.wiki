@@ -174,9 +174,10 @@ http://localhost:25565/participant.give?token=152f3f0dc44315df6430ebc82889fb3b&g
 Обязательные параметры для передачи:
 * name
 * ownerId
-Обязательные параметры для передачи:
+
+Необязательные параметры для передачи:
 * description
 
 Примеры запросов:
 
-https://fwallet.tk:25565/createGroup?token=bedef62688f99659feebda4bfde09bfe&name=group1&ownerId=2
+https://fwallet.tk:25565/group.create?token=bedef62688f99659feebda4bfde09bfe&name=testgroup1&ownerId=17
