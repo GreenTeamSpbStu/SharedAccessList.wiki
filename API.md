@@ -169,9 +169,10 @@ http://localhost:25565/participant.give?token=152f3f0dc44315df6430ebc82889fb3b&g
 *{"message":"Sender and recipient must be in same group!","exception":"IllegalAccessException"}
 
 ### Создание группы
-Запрос для создания группы осуществляется на адрес /group.create
+Запрос для создания группы осуществляется методом group.create
 
 Обязательные параметры для передачи:
+* token
 * name
 * ownerId
 
@@ -181,3 +182,26 @@ http://localhost:25565/participant.give?token=152f3f0dc44315df6430ebc82889fb3b&g
 Примеры запросов:
 
 https://fwallet.tk:25565/group.create?token=bedef62688f99659feebda4bfde09bfe&name=testgroup1&ownerId=17
+
+### Изменение информации группы
+Запрос для изменения группы осуществляется методом group.changeInfo
+
+Обязательные параметры для передачи:
+* token
+* id
+* ненулевой набор из необязательных
+
+Необязательные параметры для передачи (если параметр передается, то он меняется в базе, если же нет, то в базе остается его старое значение. Меняются только те параметры, которые были переданы. Должен быть передан хотя бы один параметр помимо обязательных):
+* description
+* name
+* ownerId
+
+Примеры запросов:
+
+Неправильный (не передаются никакие параметры):
+https://fwallet.tk:25565/group.changeInfo?id=6&token=96225cdead28776e264cae3c651c899a
+
+Правильные:
+https://fwallet.tk:25565/group.changeInfo?id=6&name=thisnamewaschanged&token=96225cdead28776e264cae3c651c899a&ownerId=17&description=pewpewpew
+https://fwallet.tk:25565/group.changeInfo?id=6&name=qwerty&token=96225cdead28776e264cae3c651c899a&ownerId=62
+https://fwallet.tk:25565/group.changeInfo?id=6&token=96225cdead28776e264cae3c651c899a&ownerId=17&description=pewpewpew
