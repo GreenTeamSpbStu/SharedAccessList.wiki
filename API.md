@@ -203,5 +203,7 @@ https://fwallet.tk:25565/group.changeInfo?id=6&token=96225cdead28776e264cae3c651
 
 Правильные:
 https://fwallet.tk:25565/group.changeInfo?id=6&name=thisnamewaschanged&token=96225cdead28776e264cae3c651c899a&ownerId=17&description=pewpewpew
+
 https://fwallet.tk:25565/group.changeInfo?id=6&name=qwerty&token=96225cdead28776e264cae3c651c899a&ownerId=62
+
 https://fwallet.tk:25565/group.changeInfo?id=6&token=96225cdead28776e264cae3c651c899a&ownerId=17&description=pewpewpew
