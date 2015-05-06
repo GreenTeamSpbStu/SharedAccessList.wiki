@@ -170,18 +170,18 @@ http://localhost:25565/participant.give?token=152f3f0dc44315df6430ebc82889fb3b&g
 
 ### Создание группы
 Запрос для создания группы осуществляется методом group.create
+Создатель сразу же добавляется в список участников группы
 
 Обязательные параметры для передачи:
 * token
 * name
-* ownerId
 
 Необязательные параметры для передачи:
 * description
 
 Примеры запросов:
 
-https://fwallet.tk:25565/group.create?token=bedef62688f99659feebda4bfde09bfe&name=testgroup1&ownerId=17
+https://fwallet.tk:25565/group.create?token=17606106552292de579ae30bdba41fd4&name=createwithparticipance
 
 ### Изменение информации группы
 Запрос для изменения группы осуществляется методом group.changeInfo
