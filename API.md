@@ -208,3 +208,16 @@ https://fwallet.tk:25565/group.changeInfo?id=6&name=thisnamewaschanged&token=962
 https://fwallet.tk:25565/group.changeInfo?id=6&name=qwerty&token=96225cdead28776e264cae3c651c899a&ownerId=62
 
 https://fwallet.tk:25565/group.changeInfo?id=6&token=96225cdead28776e264cae3c651c899a&ownerId=17&description=pewpewpew
+
+
+### Кик юзера из группы
+Запрос для исключения пользователя из группы осуществляется методом group.kick
+Кик доступен только владельцу группы(ownerId), владелец не может кикнуть себя. Пока кик не зависит от финансов никак, будет поправлено в будущем.
+
+Обязательные параметры для передачи:
+* token
+* groupId
+* userId
+
+Примеры запросов:
+https://fwallet.tk:25565/group.kick?token=f41a40b1c57a5ebd36ce79dc8afc222c&groupId=1&userId=17
