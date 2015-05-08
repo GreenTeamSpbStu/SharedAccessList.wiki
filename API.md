@@ -80,7 +80,7 @@ https://fwallet:25565/user.get?token=7fb2acb95b170de82ba4b2308615bbad&invitation
 
 **Если указан параметр id, то возвращается только профиль пользователя:**
 
-https://fwallet:25565/user.get?token=9be0f8abd9a3058295bc5ca5fd61a7de&profile&invitations&id=17
+https://fwallet.tk:25565/user.get?token=9be0f8abd9a3058295bc5ca5fd61a7de&profile&invitations&id=17
 
 {"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}
 
@@ -90,7 +90,7 @@ https://fwallet:25565/user.get?token=9be0f8abd9a3058295bc5ca5fd61a7de&profile&in
 
 Пример запроса:
 
-https://fwallet:25565/group.get?id=1
+https://fwallet.tk:25565/group.get?id=1
 
 * {"id":1,"creationDate":2015-05-01 22:35:38.0,"ownerId":17,"description":"Группа быстрого реагирования для ослепления вражеской команды.","name":"Быдлокодеры"}
 
@@ -104,7 +104,7 @@ https://fwallet:25565/group.get?id=1
 
 Пример запроса:
 
-https://fwallet:25565/invitation.accept?token=b07fce5a72b3f2fcfc3f39623b50fe36&id=1
+https://fwallet.tk:25565/invitation.accept?token=b07fce5a72b3f2fcfc3f39623b50fe36&id=1
 
 Ответ:
 
