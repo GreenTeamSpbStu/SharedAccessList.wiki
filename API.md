@@ -74,13 +74,13 @@ https://fwallet.tk:25565/user.get?token=bedef62688f99659feebda4bfde09bfe&profile
 
 **Для получения приглашений указать параметр invitations:**
 
-http://fwallet:25565/user.get?token=7fb2acb95b170de82ba4b2308615bbad&invitations&profile
+https://fwallet:25565/user.get?token=7fb2acb95b170de82ba4b2308615bbad&invitations&profile
 
 * {"invitaitons":[{"groupId":1,"invitationTime":2015-05-02 00:32:24.0,"senderId":62}],"profile":{"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}}
 
 **Если указан параметр id, то возвращается только профиль пользователя:**
 
-http://fwallet:25565/user.get?token=9be0f8abd9a3058295bc5ca5fd61a7de&profile&invitations&id=17
+https://fwallet:25565/user.get?token=9be0f8abd9a3058295bc5ca5fd61a7de&profile&invitations&id=17
 
 {"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}
 
@@ -90,7 +90,7 @@ http://fwallet:25565/user.get?token=9be0f8abd9a3058295bc5ca5fd61a7de&profile&inv
 
 Пример запроса:
 
-http://fwallet:25565/group.get?id=1
+https://fwallet:25565/group.get?id=1
 
 * {"id":1,"creationDate":2015-05-01 22:35:38.0,"ownerId":17,"description":"Группа быстрого реагирования для ослепления вражеской команды.","name":"Быдлокодеры"}
 
@@ -104,7 +104,7 @@ http://fwallet:25565/group.get?id=1
 
 Пример запроса:
 
-http://fwallet:25565/invitation.accept?token=b07fce5a72b3f2fcfc3f39623b50fe36&id=1
+https://fwallet:25565/invitation.accept?token=b07fce5a72b3f2fcfc3f39623b50fe36&id=1
 
 Ответ:
 
@@ -112,7 +112,7 @@ http://fwallet:25565/invitation.accept?token=b07fce5a72b3f2fcfc3f39623b50fe36&id
 
 Для отказа добавить аргумент reject.
 
-http://localhost:25565/invitation.accept?token=b07fce5a72b3f2fcfc3f39623b50fe36&id=1&reject
+https://fwallet.tk:25565/invitation.accept?token=b07fce5a72b3f2fcfc3f39623b50fe36&id=1&reject
 
 * <Пусто>
 
@@ -131,7 +131,7 @@ http://localhost:25565/invitation.accept?token=b07fce5a72b3f2fcfc3f39623b50fe36&
 
 Пример запроса:
 
-http://localhost:25565/invitation.create?token=d2f36ab55b13d92868a815c43e679728&groupId=1&recipientId=62
+https://fwallet.tk:25565/invitation.create?token=d2f36ab55b13d92868a815c43e679728&groupId=1&recipientId=62
 
 Ответ:
 
@@ -156,15 +156,15 @@ http://localhost:25565/invitation.create?token=d2f36ab55b13d92868a815c43e679728&
 
 Пример запроса:
 
-http://localhost:25565/participant.give?token=152f3f0dc44315df6430ebc82889fb3b&groupId=1&recipientId=62&amount=-20
+https://fwallet.tk:25565/participant.give?token=152f3f0dc44315df6430ebc82889fb3b&groupId=1&recipientId=62&amount=-20
 
 * {"message":"Amount must be positive!","exception":"IllegalArgumentException"}
 
-http://localhost:25565/participant.give?token=152f3f0dc44315df6430ebc82889fb3b&groupId=1&recipientId=62&amount=20
+https://fwallet.tk:25565/participant.give?token=152f3f0dc44315df6430ebc82889fb3b&groupId=1&recipientId=62&amount=20
 
 * <Пусто>
 
-http://localhost:25565/participant.give?token=152f3f0dc44315df6430ebc82889fb3b&groupId=1&recipientId=61&amount=20
+https://fwallet.tk:25565/participant.give?token=152f3f0dc44315df6430ebc82889fb3b&groupId=1&recipientId=61&amount=20
 
 *{"message":"Sender and recipient must be in same group!","exception":"IllegalAccessException"}
 
