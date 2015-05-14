@@ -85,14 +85,20 @@ https://fwallet.tk:25565/user.get?token=9be0f8abd9a3058295bc5ca5fd61a7de&profile
 {"mail":"suhininalex@gmail.com","name":"suhininalex","avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}
 
 ### Получение информации о группе
+Какие параметры указываем, такие данные и возвращаются! Любой набор необязательных параметров
+Варианты:
+* participants (работает)
+* orders (не работает)
+* feed (не работает)
+* . . .
 
-Обязательное поле - id
+Обязательное поле - groupId, при передаче необязательных параметров нужен токен
 
 Пример запроса:
 
-https://fwallet.tk:25565/group.get?id=1
+https://fwallet.tk:25565/group.get?token=c71ae9b43163d0d9b8880d7cb2edb2a3&participants&groupId=1
 
-* {"id":1,"creationDate":2015-05-01 22:35:38.0,"ownerId":17,"description":"Группа быстрого реагирования для ослепления вражеской команды.","name":"Быдлокодеры"}
+* {"group":{"name":"Быдлокодеры","description":"Группа быстрого реагирования для ослепления вражеской команды.","id":1,"ownerId":17,"creationDate":"2015-05-01 22:35:38.0"},"participants":[{"balance":40.0,"user":{"mail":"suhininalex@gmail.com","name":"suhininalex","id":17,"avatar":"http:\/\/www.gravatar.com\/avatar\/13a696376adb7380c6f6b7acaee0b01e?size=200"}},{"balance":0.0,"user":{"mail":"test@rambler.ru","name":"Дмитрий","id":62,"avatar":"http:\/\/www.gravatar.com\/avatar\/25fdb13e7409bc2e91f9fd1112c1fd32?size=200"}}]}
 
 ### Принятие приглашения
 Запрос для принятия приглашения осуществляется на адрес invitation.accept
